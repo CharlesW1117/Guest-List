@@ -1,0 +1,15 @@
+/*Highlight selected guest*/
+
+li {
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+li:hover {
+  background-color: #e0ffe0;
+}
+
+.selected {
+  background-color: #a0ffa0;
+  font-weight: bold;
+}
